@@ -207,8 +207,8 @@ em{font-style:italic;color:var(--lamp)}
 #fin{position:absolute;inset:0;background:#050506;opacity:0;visibility:hidden;transition:opacity 2.6s ease, visibility 0s linear 2.6s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3vh,30px);padding:var(--top) var(--gr) var(--bot) var(--gl);text-align:center}
 #fin.on{opacity:1;visibility:visible;transition:opacity 2.6s ease, visibility 0s}
 .fin-mark{display:block;width:12px;height:17px;background:var(--lamp);box-shadow:0 0 22px rgba(240,169,63,.85);opacity:0;transition:opacity 1.6s ease 2.4s}
-.fin-by{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(19px,1.8vw,30px);color:var(--ash);margin-bottom:calc(-1 * clamp(6px,1.2vh,14px));opacity:0;transform:translateY(8px);transition:opacity 2.2s cubic-bezier(.4,0,.3,1) 2.9s, transform 2.6s cubic-bezier(.22,.6,.2,1) 2.9s}
-.fin-name{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,56px);letter-spacing:.01em;color:var(--ink);opacity:0;transform:translateY(8px);transition:opacity 2.2s cubic-bezier(.4,0,.3,1) 4.6s, transform 2.6s cubic-bezier(.22,.6,.2,1) 4.6s}
+.fin-by{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(19px,1.8vw,30px);color:var(--ash);margin-top:calc(-1 * clamp(4px,.8vh,10px));opacity:0;transform:translateY(8px);transition:opacity 2.2s cubic-bezier(.4,0,.3,1) 5.6s, transform 2.6s cubic-bezier(.22,.6,.2,1) 5.6s}
+.fin-name{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,56px);letter-spacing:.01em;color:var(--ink);opacity:0;transform:translateY(8px);transition:opacity 2.2s cubic-bezier(.4,0,.3,1) 2.9s, transform 2.6s cubic-bezier(.22,.6,.2,1) 2.9s}
 .fin-again{margin-top:clamp(18px,4vh,40px);opacity:0;transition:opacity 1.6s ease 8.2s}
 #fin.on .fin-mark,#fin.on .fin-by,#fin.on .fin-name,#fin.on .fin-again{opacity:1;transform:none}
 #nudge{position:absolute;right:var(--gr);bottom:calc(env(safe-area-inset-bottom,0px) + clamp(70px,10vh,96px));font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--lamp);opacity:0;transition:opacity .8s ease;pointer-events:none}
@@ -254,7 +254,7 @@ em{font-style:italic;color:var(--lamp)}
   <div id="grain" aria-hidden="true"></div>
   <div id="text" aria-live="polite"></div>
   <div id="nudge" aria-hidden="true">Next ›</div>
-  <div id="fin" aria-live="polite"><i class="fin-mark"></i><p class="fin-by">Made by a neighbor.</p><p class="fin-name">Brok3n by Design</p><button class="btn fin-again" type="button" data-act="replay">Watch again</button></div>
+  <div id="fin" aria-live="polite"><i class="fin-mark"></i><p class="fin-name">Brok3n by Design</p><p class="fin-by">Just another light on your street.</p><button class="btn fin-again" type="button" data-act="replay">Watch again</button></div>
 
   <section id="intro" aria-label="Title">
     <p class="sec"><i class="mk"></i>An essay in motion · about six minutes</p>
